@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/29211578/README.md)
-# 🎬 Netflix EDA — PlutoAcademy AI & ML Internship (Project 01)
+# 🎬 Netflix EDA (Project 01)
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://python.org)
 [![Pandas](https://img.shields.io/badge/Pandas-EDA-green.svg)](https://pandas.pydata.org)
@@ -8,7 +8,7 @@
 
 ## 📌 Project Overview
 
-This is **Project 01** of the PlutoAcademy AI & ML Internship.  
+This is **Project 01** 
 The goal is to perform a complete **Exploratory Data Analysis (EDA)** on the Netflix Movies & TV Shows dataset and derive 5 actionable business insights.
 
 ---
@@ -16,15 +16,15 @@ The goal is to perform a complete **Exploratory Data Analysis (EDA)** on the Net
 ## 📂 Repository Structure
 
 ```
-├── PlutoAcademy_Project01_EDA_Netflix.ipynb   # Main notebook (Colab-ready)
-├── netflix_cleaned.csv                         # Cleaned dataset (generated after running)
-├── chart1_pie_type_split.png                   # Movie vs TV Show pie chart
-├── chart2_bar_top_countries.png                # Top 10 countries bar chart
-├── chart3_line_yearly_content.png              # Content growth line chart
-├── chart4_histogram_duration.png               # Movie duration histogram
-├── chart5_scatter_year_duration.png            # Year vs Duration scatter plot
-├── chart6_heatmap_monthly.png                  # Monthly content heatmap
-├── chart7_bar_genres.png                       # Top 10 genres bar chart
+├── Exploratory_Data_Analysis_&_Insights_Report.ipynb   # Main notebook (Colab-ready)
+├── netflix_cleaned.csv                                 # Cleaned dataset (generated after running)
+├── chart1_pie_type_split.png                           # Movie vs TV Show pie chart
+├── chart2_bar_top_countries.png                        # Top 10 countries bar chart
+├── chart3_line_yearly_content.png                      # Content growth line chart
+├── chart4_histogram_duration.png                       # Movie duration histogram
+├── chart5_scatter_year_duration.png                    # Year vs Duration scatter plot
+├── chart6_heatmap_monthly.png                          # Monthly content heatmap
+├── chart7_bar_genres.png                               # Top 10 genres bar chart
 └── README.md
 ```
 
@@ -108,7 +108,7 @@ India ranking **#2 globally** in Netflix content production — ahead of the UK,
 ## ▶️ How to Run
 
 1. Open [Google Colab](https://colab.research.google.com)
-2. Upload `PlutoAcademy_Project01_EDA_Netflix.ipynb`
+2. Upload `Exploratory_Data_Analysis_&_Insights_Report.ipynb`
 3. upload the netflix_titles.csv file in /content/sample_data (manually)
 4. Run all cells top to bottom (`Runtime → Run all`)
 
